@@ -1327,6 +1327,13 @@
       url: https://images.igdb.com/igdb/image/upload/t_720p/cocbov.jpg
       width: 720
       height: 540
+  - id: 52189
+    title: Grand Theft Auto VI
+    link: https://www.backloggd.com/games/grand-theft-auto-vi/
+    cover:
+      url: https://images.igdb.com/igdb/image/upload/t_720p/cocv1v.jpg
+      width: 720
+      height: 540
   - id: 338069
     title: Nintendo Switch 2 Welcome Tour
     link: https://www.backloggd.com/games/nintendo-switch-2-welcome-tour/
