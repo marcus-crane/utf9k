@@ -3219,6 +3219,13 @@
       url: https://images.igdb.com/igdb/image/upload/t_720p/cobu6p.jpg
       width: 720
       height: 540
+  - id: 11807
+    title: .Hack//Infection
+    link: https://www.backloggd.com/games/dot-hack-slash-slash-infection/
+    cover:
+      url: https://images.igdb.com/igdb/image/upload/t_720p/co1oub.jpg
+      width: 720
+      height: 540
   - id: 103020
     title: Fallout 76
     link: https://www.backloggd.com/games/fallout-76/
@@ -3609,13 +3616,6 @@
     link: https://www.backloggd.com/games/nier-replicant-ver-dot-1-22474487139-dot-dot-dot/
     cover:
       url: https://images.igdb.com/igdb/image/upload/t_720p/co5h0n.jpg
-      width: 720
-      height: 540
-  - id: 11807
-    title: .Hack//Infection
-    link: https://www.backloggd.com/games/dot-hack-slash-slash-infection/
-    cover:
-      url: https://images.igdb.com/igdb/image/upload/t_720p/co1oub.jpg
       width: 720
       height: 540
   - id: 281562
