@@ -1,17 +1,10 @@
 - list: Playing
   games:
-  - id: 19686
-    title: Resident Evil 2
-    link: https://www.backloggd.com/games/resident-evil-2--1/
+  - id: 199447
+    title: Beat Hazard 3
+    link: https://www.backloggd.com/games/beat-hazard-3/
     cover:
-      url: https://images.igdb.com/igdb/image/upload/t_720p/co1ir3.jpg
-      width: 720
-      height: 540
-  - id: 114392
-    title: A Dance of Fire and Ice
-    link: https://www.backloggd.com/games/a-dance-of-fire-and-ice/
-    cover:
-      url: https://images.igdb.com/igdb/image/upload/t_720p/co20u0.jpg
+      url: https://images.igdb.com/igdb/image/upload/t_720p/co5bj6.jpg
       width: 720
       height: 540
 - list: Backlog
