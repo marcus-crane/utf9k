@@ -14,8 +14,8 @@
     "build": "hugo && npx rehype-cli public -o"
   },
   "devDependencies": {
-    "@shikijs/rehype": "^4.5.0",
-    "@shikijs/transformers": "^4.5.0",
+    "@shikijs/rehype": "^4.8.2",
+    "@shikijs/transformers": "^4.8.2",
     "hast-util-from-html": "^2.1.0",
     "hast-util-to-string": "^3.0.1",
     "pele": "^1.13.0",
