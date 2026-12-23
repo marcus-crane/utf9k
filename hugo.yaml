@@ -45,6 +45,12 @@ menus:
       pageRef: /uses
       weight: 90
 
+frontmatter:
+  lastmod:
+    - lastmod
+    - :git
+    - date
+
 markup:
   highlight:
     codeFences: true
