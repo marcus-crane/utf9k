@@ -3,10 +3,10 @@ title: {{ .Title }}
 {{- with .Description }}
 description: {{ . }}
 {{- end }}
-{{- with .Param "slug" }}
+{{- with .Slug }}
 slug: {{ . }}
 {{- end }}
-{{- with .Param "lastmod" }}
+{{- with .Lastmod }}
 lastmod: {{ .Format "2006-01-02" }}
 {{- end }}
 {{- with .Param "tags" }}
