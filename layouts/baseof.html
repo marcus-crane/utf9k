@@ -104,5 +104,10 @@
         <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
       {{ end }}
     {{ end }}
+    {{ if in .Content `<pre class="mermaid">` }}
+      {{ with resources.Get "js/diagrams.js" | js.Build (dict "target" $opts.target "minify" (not hugo.IsDevelopment)) | fingerprint }}
+        <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+      {{ end }}
+    {{ end }}
   </body>
 </html>

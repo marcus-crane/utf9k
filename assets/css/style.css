@@ -1513,3 +1513,48 @@ dialog button {
   border: 1px solid #9ea78c;
   border-color: var(--line);
 }
+
+/* Mermaid / Pele diagrams */
+.diagram {
+  --pele-bg: var(--card);
+  --pele-fg: var(--ink);
+  --pele-muted: var(--muted);
+  --pele-line: var(--muted);
+  --pele-surface: var(--tint);
+  --pele-surface-alt: var(--bg);
+  --pele-border: var(--line);
+  --pele-accent: var(--link);
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+
+.diagram svg {
+  display: block;
+  margin: 0 auto;
+}
+
+figure[data-code="mermaid"] figcaption {
+  display: none;
+}
+
+/* Syntax highlights */
+.shiki {
+  background: var(--shiki-light-bg);
+}
+
+.shiki,
+.shiki span {
+  color: var(--shiki-light);
+  font-style: var(--shiki-light-font-style);
+}
+
+:root[data-theme="dark"] .shiki {
+  background: var(--shiki-dark-bg);
+}
+
+:root[data-theme="dark"] .shiki,
+:root[data-theme="dark"] .shiki span {
+  color: var(--shiki-dark);
+  font-style: var(--shiki-dark-font-style);
+}

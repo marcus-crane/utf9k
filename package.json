@@ -16,10 +16,7 @@
   "devDependencies": {
     "@shikijs/rehype": "^4.8.2",
     "@shikijs/transformers": "^4.8.2",
-    "hast-util-from-html": "^2.1.0",
-    "hast-util-to-string": "^3.0.1",
     "pele": "^1.13.0",
-    "rehype-cli": "^12.0.1",
-    "unist-util-visit": "^5.2.0"
+    "rehype-cli": "^12.0.1"
   }
 }
