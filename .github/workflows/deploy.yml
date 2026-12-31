@@ -31,7 +31,7 @@ jobs:
         run: npm ci
       - name: Setup Python
         id: setup-python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11.0"
           cache: 'pip'
