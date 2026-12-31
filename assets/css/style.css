@@ -1539,22 +1539,73 @@ figure[data-code="mermaid"] figcaption {
 }
 
 /* Syntax highlights */
-.shiki {
-  background: var(--shiki-light-bg);
+.chroma {
+  --code-keyword: #af3a03;
+  --code-name: #b57614;
+  --code-string: #79740e;
+  --code-number: #8f3f71;
+  --code-tag: #9d0006;
+  --code-comment: #6f6558;
 }
 
-.shiki,
-.shiki span {
-  color: var(--shiki-light);
-  font-style: var(--shiki-light-font-style);
+:root[data-theme="dark"] .chroma {
+  --code-keyword: #fe8019;
+  --code-name: #fabd2f;
+  --code-string: #b8bb26;
+  --code-number: #d3869b;
+  --code-tag: #fb4934;
+  --code-comment: #a89984;
 }
 
-:root[data-theme="dark"] .shiki {
-  background: var(--shiki-dark-bg);
+.chroma [class^="k"],
+.chroma .o,
+.chroma .ow {
+  color: var(--code-keyword);
 }
 
-:root[data-theme="dark"] .shiki,
-:root[data-theme="dark"] .shiki span {
-  color: var(--shiki-dark);
-  font-style: var(--shiki-dark-font-style);
+.chroma .kt,
+.chroma .nb,
+.chroma .bp,
+.chroma .nf,
+.chroma .fm {
+  color: var(--code-name);
+}
+
+.chroma [class^="s"],
+.chroma .dl,
+.chroma .na,
+.chroma .gi {
+  color: var(--code-string);
+}
+
+.chroma [class^="m"],
+.chroma .no {
+  color: var(--code-number);
+}
+
+.chroma .nt,
+.chroma .nl,
+.chroma .gd {
+  color: var(--code-tag);
+}
+
+.chroma .c,
+.chroma .c1,
+.chroma .ch,
+.chroma .cm,
+.chroma .cp {
+  color: var(--code-comment);
+  font-style: italic;
+}
+
+.chroma .na {
+  font-weight: bold;
+}
+
+.chroma .go {
+  color: var(--muted);
+}
+
+.chroma .hl {
+  background: var(--card);
 }

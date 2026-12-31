@@ -11,12 +11,9 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "build": "hugo && npx rehype-cli public -o"
+    "build": "hugo"
   },
   "devDependencies": {
-    "@shikijs/rehype": "^4.8.2",
-    "@shikijs/transformers": "^4.8.2",
-    "pele": "^1.13.0",
-    "rehype-cli": "^12.0.1"
+    "pele": "^1.13.0"
   }
 }
