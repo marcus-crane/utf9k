@@ -7,6 +7,9 @@ on:
 jobs:
   external-sync:
     runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -28,14 +31,13 @@ jobs:
         env:
           BROWSERLESS_URL: ${{ secrets.BROWSERLESS_URL }}
           BROWSERLESS_TOKEN: ${{ secrets.BROWSERLESS_TOKEN }}
-      - name: Check for early exit
+      - name: Push and deploy if there are any changes
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -eux
-          if [[ `git rev-list --count HEAD ^main` == 0 ]]; then
+          if [[ $(git rev-list --count origin/main..HEAD) == 0 ]]; then
             exit 0
           fi
-      - name: Push changes
-        uses: ad-m/github-push-action@master
-        with:
-          github_token: ${{ secrets.PAT_TOKEN }}
-          branch: ${{ github.ref }} 
+          git push
+          gh workflow run deploy.yml --ref main

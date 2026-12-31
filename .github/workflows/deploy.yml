@@ -4,10 +4,6 @@ on:
     branches:
       - main
   workflow_dispatch:
-  workflow_run:
-    workflows: [External Sync, Obsidian Sync]
-    types:
-      - completed
 jobs:
   build:
     runs-on: ubuntu-24.04
@@ -29,17 +25,8 @@ jobs:
           node-version: '25.9.0'
       - name: Install dependencies
         run: npm ci
-      - name: Setup Python
-        id: setup-python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.11.0"
-          cache: 'pip'
-      - name: Generate metadata and build site
-        run: ./ci/deploy.sh
-        env:
-          BROWSERLESS_URL: ${{ secrets.BROWSERLESS_URL }}
-          BROWSERLESS_TOKEN: ${{ secrets.BROWSERLESS_TOKEN }}
+      - name: Build site
+        run: npm run build
       - name: Publish to Bunny CDN
         uses: BunnyWay/actions/deploy-site@deploy-site_0.1.2
         with:

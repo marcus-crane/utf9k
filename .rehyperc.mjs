@@ -1,5 +1,4 @@
 import rehypeShiki from '@shikijs/rehype'
-import rehypePele from './.rehype-pele.mjs'
 import {
   transformerNotationDiff,
   transformerNotationHighlight,
@@ -11,11 +10,10 @@ import {
 
 export default {
   plugins: [
-    rehypePele,
     [rehypeShiki, {
       themes: {
-        light: 'monokai',
-        dark: 'rose-pine-moon'
+        light: 'vitesse-light',
+        dark: 'everforest-dark'
       },
       defaultColor: false,
       transformers: [
