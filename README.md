@@ -28,8 +28,6 @@ To get started, you'll want to install Hugo using one of the variety of [officia
 
 You'll also need [Node.js](https://nodejs.org/en) installed as well. Once installed, you can install the development dependencies with `npm install`.
 
-Personally, I like using [Bun](https://bun.com/docs) over NPM but it's all the same really.
-
 From here, all that's left is running `hugo server` to start up a local server.
 
 You should be able to access the development version of the site at http://localhost:1313
