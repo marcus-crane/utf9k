@@ -58,7 +58,7 @@ Here was what appeared to be a complete set of service account credentials for a
 
 Speaking of service accounts, I found a couple of Okta service accounts floating around as well.
 
-![A request showing a redacted username and password field bound for an okta.com domain](https://cdn.utf9k.net/blog/postman-search/okta-token.png)
+![A request showing a redacted username and password field bound for an okta.com domain](https://cdn.utf9k.net/blog/postman-search/okta-login.png)
 
 Deloitte have had a rough time lately, suffering from at least two data breaches, and they probably won't be happy to know that a few of their employees are freely publishing collections detailing some of their internal systems as well. On the upside, they seemed to be for domains that aren't resolvable from the public web thankfully.
 
